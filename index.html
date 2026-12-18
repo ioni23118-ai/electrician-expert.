@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="ELECTRICIAN-EXPERT — calculator electric, conversii, dicționar și lecții de bază.">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>ELECTRICIAN-EXPERT</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--panel2:#18263d;--line:#263852;--txt:#edf4ff;--muted:#a8b8cc;--accent:#38bdf8;--green:#34d399;--warn:#fbbf24}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#172b45 0,var(--bg) 55%);color:var(--txt);font:16px system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+header{padding:22px 18px 14px;max-width:1000px;margin:auto} .brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:15px;background:#12314a;display:grid;place-items:center;font-size:26px;border:1px solid #285477}h1{font-size:clamp(20px,5vw,28px);margin:0;letter-spacing:.3px}header p{margin:8px 0 0;color:var(--muted);font-size:14px}
+main{max-width:1000px;margin:auto;padding:8px 16px 100px}.tabs{display:flex;gap:8px;overflow:auto;padding:8px 0 14px;position:sticky;top:0;background:#0b1220ee;z-index:4}.tabs button{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:11px 14px;border-radius:12px;font-weight:650}.tabs button.active{background:#123b56;color:#dff6ff;border-color:#247ba4}
+section{display:none}section.active{display:block}.card{background:linear-gradient(145deg,var(--panel),#101a2b);border:1px solid var(--line);border-radius:18px;padding:18px;margin:10px 0;box-shadow:0 12px 35px #0002}.card h2{font-size:19px;margin:0 0 8px}.muted{color:var(--muted);font-size:14px;line-height:1.5}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.field{display:flex;flex-direction:column;gap:7px;margin:12px 0}label{font-size:13px;color:var(--muted)}input,select{width:100%;padding:13px;border:1px solid var(--line);border-radius:11px;background:#0a1423;color:var(--txt);font:inherit}button.action{border:0;background:var(--accent);color:#062033;font-weight:800;padding:13px 16px;border-radius:12px;font:inherit;cursor:pointer}button.secondary{background:var(--panel2);color:var(--txt);border:1px solid var(--line)}.result{padding:14px;background:#0a1d2b;border:1px solid #20516b;border-radius:12px;margin-top:12px;min-height:50px;line-height:1.5}.formula{font-size:24px;font-weight:800;color:#7dd3fc;margin:8px 0}.pill{display:inline-block;padding:5px 9px;border-radius:20px;background:#123b34;color:#a7f3d0;font-size:12px;font-weight:700}.warning{border-left:4px solid var(--warn);padding:10px 13px;background:#382b12;color:#ffe7ae;border-radius:8px;font-size:13px;line-height:1.5}.listitem{padding:12px 0;border-bottom:1px solid var(--line)}.listitem:last-child{border:0}.listitem b{display:block;margin-bottom:4px}.answers{display:grid;gap:8px;margin-top:12px}.answers button{text-align:left;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--txt)}footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">⚡</div><div><h1>ELECTRICIAN-EXPERT</h1><span class="pill">Instrumente și învățare</span></div></div><p>Calculator electric • Conversii • Dicționar • Lecții</p></header>
+<main>
+<nav class="tabs" aria-label="Navigare">
+<button class="active" data-tab="home">Acasă</button><button data-tab="calc">Calculator</button><button data-tab="convert">Conversii</button><button data-tab="dict">Dicționar</button><button data-tab="learn">Lecții & test</button>
+</nav>
+<section id="home" class="active">
+<div class="card"><h2>Bine ai venit!</h2><p class="muted">Un spațiu simplu pentru formule electrice de bază, conversii de unități și recapitularea noțiunilor.</p><div class="grid"><div class="card"><div class="formula">U = R × I</div><b>Legea lui Ohm</b><p class="muted">Relația dintre tensiune, rezistență și curent.</p></div><div class="card"><div class="formula">P = U × I</div><b>Puterea electrică</b><p class="muted">Puterea într-un circuit de curent continuu.</p></div></div></div>
+<div class="card"><h2>Începe de aici</h2><div class="listitem">🧮 <b>Calculator</b><span class="muted">Calculează U, I, R sau P din valori cunoscute.</span></div><div class="listitem">🔁 <b>Conversii</b><span class="muted">Transformă unități uzuale.</span></div><div class="listitem">📘 <b>Lecții</b><span class="muted">Recapitulează conceptele și verifică ce ai învățat.</span></div></div>
+<div class="warning">Siguranță: aplicația este pentru învățare. Nu lucra la prize, tablouri sau instalații electrice și nu atinge conductori. Lucrările reale se fac numai de persoane calificate, cu supravegherea unui adult responsabil.</div>
+</section>
+<section id="calc">
+<div class="card"><h2>Calculator electric</h2><p class="muted">Introdu două valori cunoscute. Calculatorul determină celelalte mărimi folosind relațiile de bază pentru un circuit rezistiv simplificat.</p>
+<div class="grid">
+<div class="field"><label for="u">Tensiune U (V)</label><input id="u" type="number" min="0" step="any" placeholder="ex. 12"></div>
+<div class="field"><label for="i">Curent I (A)</label><input id="i" type="number" min="0" step="any" placeholder="ex. 2"></div>
+<div class="field"><label for="r">Rezistență R (Ω)</label><input id="r" type="number" min="0" step="any" placeholder="ex. 6"></div>
+<div class="field"><label for="p">Putere P (W)</label><input id="p" type="number" min="0" step="any" placeholder="ex. 24"></div>
+</div><button class="action" id="calculate">Calculează</button> <button class="action secondary" id="clearCalc">Resetează</button><div class="result" id="calcResult" aria-live="polite">Rezultatele vor apărea aici.</div></div>
+<div class="warning">Model educațional simplificat, pentru exemple teoretice de joasă tensiune. Nu îl folosi pentru dimensionarea instalațiilor reale sau pentru decizii de siguranță.</div>
+</section>
+<section id="convert">
+<div class="card"><h2>Convertor de unități</h2><div class="field"><label for="convType">Mărime</label><select id="convType"><option value="voltage">Tensiune</option><option value="current">Curent</option><option value="resistance">Rezistență</option><option value="power">Putere</option><option value="energy">Energie</option></select></div>
+<div class="grid"><div class="field"><label for="convValue">Valoare</label><input id="convValue" type="number" step="any" value="1"></div><div class="field"><label for="convFrom">Din</label><select id="convFrom"></select></div><div class="field"><label for="convTo">În</label><select id="convTo"></select></div></div><div class="result" id="convResult" aria-live="polite">1 V = 1 V</div></div>
+</section>
+<section id="dict">
+<div class="card"><h2>Dicționar electric</h2><div class="field"><label for="searchTerm">Caută un termen</label><input id="searchTerm" placeholder="ex. tensiune, curent..."></div><div id="terms"></div></div>
+</section>
+<section id="learn">
+<div class="card"><h2>Lecții scurte</h2>
+<div class="listitem"><b>1. Tensiunea electrică (U)</b><span class="muted">Diferența de potențial electric dintre două puncte. Unitatea de măsură este voltul (V).</span></div>
+<div class="listitem"><b>2. Curentul electric (I)</b><span class="muted">Rata de trecere a sarcinii electrice. Unitatea de măsură este amperul (A).</span></div>
+<div class="listitem"><b>3. Rezistența (R)</b><span class="muted">Mărime care caracterizează opoziția unui element la trecerea curentului. Unitatea este ohmul (Ω).</span></div>
+<div class="listitem"><b>4. Puterea (P)</b><span class="muted">Rata transferului sau transformării energiei. Unitatea este wattul (W).</span></div>
+<div class="listitem"><b>5. Energia</b><span class="muted">Puterea consumată într-un interval de timp. În facturare se folosește frecvent kilowatt-oră (kWh).</span></div>
+</div>
+<div class="card"><h2>Test de verificare</h2><p class="muted" id="quizProgress">Întrebarea 1 din 4</p><h3 id="question"></h3><div class="answers" id="answers"></div><div class="result" id="quizResult" aria-live="polite">Alege un răspuns.</div><button class="action" id="nextQuestion" style="margin-top:12px" disabled>Următoarea întrebare</button></div>
+</section>
+<footer>ELECTRICIAN-EXPERT • Versiune educațională 1.0</footer>
+</main>
+<script>
+const tabs=[...document.querySelectorAll('[data-tab]')];tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('main section').forEach(s=>s.classList.toggle('active',s.id===b.dataset.tab));window.scrollTo({top:0,behavior:'smooth'});}));
+const num=id=>{const v=document.getElementById(id).value.trim();return v===''?null:Number(v)};
+document.getElementById('calculate').onclick=()=>{let U=num('u'),I=num('i'),R=num('r'),P=num('p');let vals=[U,I,R,P];if(vals.filter(v=>v!==null).length<2||vals.some(v=>v!==null&&(!Number.isFinite(v)||v<0))){document.getElementById('calcResult').textContent='Introdu cel puțin două valori numerice pozitive sau zero.';return;}let out=[];const set=(k,v)=>{if(Number.isFinite(v)&&v>=0){if(k==='U')U=v;if(k==='I')I=v;if(k==='R')R=v;if(k==='P')P=v;}};
+if(U!==null&&I!==null){set('R',I?U/I:null);set('P',U*I)}
+else if(U!==null&&R!==null){set('I',R?U/R:null);set('P',R?U*U/R:null)}
+else if(I!==null&&R!==null){set('U',I*R);set('P',I*I*R)}
+else if(P!==null&&U!==null){set('I',U?P/U:null);set('R',P?U*U/P:null)}
+else if(P!==null&&I!==null){set('U',I?P/I:null);set('R',I?P/(I*I):null)}
+else if(P!==null&&R!==null){set('I',Math.sqrt(P/R));set('U',Math.sqrt(P*R))}
+else{document.getElementById('calcResult').textContent='Pentru aceste două valori nu există o soluție unică în modelul simplificat. Încearcă U și I, U și R sau I și R.';return;}
+[['Tensiune U',U,'V'],['Curent I',I,'A'],['Rezistență R',R,'Ω'],['Putere P',P,'W']].forEach(([n,v,u])=>{if(v!==null&&Number.isFinite(v))out.push(n+': '+Number(v.toPrecision(6))+' '+u)});document.getElementById('calcResult').innerHTML=out.join('<br>')||'Nu s-a putut calcula. Verifică valorile.';};
+document.getElementById('clearCalc').onclick=()=>{['u','i','r','p'].forEach(id=>document.getElementById(id).value='');document.getElementById('calcResult').textContent='Rezultatele vor apărea aici.'};
+const units={voltage:{V:1,mV:.001,kV:1000},current:{A:1,mA:.001,kA:1000},resistance:{'Ω':1,kΩ:1000,MΩ:1e6},power:{W:1,kW:1000,mW:.001},energy:{Wh:1,kWh:1000,J:1/3600}};
+function fillUnits(){let type=document.getElementById('convType').value,from=document.getElementById('convFrom'),to=document.getElementById('convTo');from.innerHTML=to.innerHTML='';Object.keys(units[type]).forEach((u,i)=>{from.add(new Option(u,u));to.add(new Option(u,u))});if(to.options.length>1)to.selectedIndex=1;convert()}
+function convert(){let type=document.getElementById('convType').value,v=Number(document.getElementById('convValue').value),a=document.getElementById('convFrom').value,b=document.getElementById('convTo').value;if(!Number.isFinite(v)||!a||!b){document.getElementById('convResult').textContent='Introdu o valoare validă.';return}let result=v*units[type][a]/units[type][b];document.getElementById('convResult').textContent=v+' '+a+' = '+Number(result.toPrecision(8))+' '+b}
+['convType','convValue','convFrom','convTo'].forEach(id=>document.getElementById(id).addEventListener('input',id==='convType'?fillUnits:convert));fillUnits();
+const glossary=[['Amper (A)','Unitatea de măsură a intensității curentului electric.'],['Curent electric','Mișcarea ordonată a sarcinilor electrice.'],['Circuit electric','Ansamblu de elemente conectate prin care poate circula curentul.'],['Ohm (Ω)','Unitatea de măsură a rezistenței electrice.'],['Putere (W)','Rata transferului sau transformării energiei.'],['Rezistență','Mărime ce exprimă opoziția față de trecerea curentului.'],['Tensiune (V)','Diferența de potențial electric dintre două puncte.'],['Watt-oră (Wh)','Unitate de energie egală cu puterea de un watt utilizată timp de o oră.'],['Volt (V)','Unitatea de măsură a tensiunii electrice.']];
+function renderTerms(){let q=document.getElementById('searchTerm').value.toLowerCase();document.getElementById('terms').innerHTML=glossary.filter(x=>x.join(' ').toLowerCase().includes(q)).map(x=>'<div class="listitem"><b>'+x[0]+'</b><span class="muted">'+x[1]+'</span></div>').join('')||'<p class="muted">Nu am găsit termenul.</p>'}
+document.getElementById('searchTerm').addEventListener('input',renderTerms);renderTerms();
+const quiz=[{q:'Care este unitatea de măsură a tensiunii?',a:['Amper (A)','Volt (V)','Ohm (Ω)'],c:1,e:'Tensiunea se măsoară în volți (V).'},{q:'Ce formulă exprimă legea lui Ohm?',a:['U = R × I','P = m × g','E = m × c²'],c:0,e:'Legea lui Ohm: U = R × I.'},{q:'În ce unitate se măsoară puterea?',a:['Watt (W)','Volt (V)','Ohm (Ω)'],c:0,e:'Puterea electrică se măsoară în wați (W).'},{q:'Ce măsoară amperul?',a:['Rezistența','Curentul electric','Energia'],c:1,e:'Amperul (A) este unitatea curentului electric.'}];let qi=0,score=0,answered=false;
+function showQ(){let q=quiz[qi];document.getElementById('quizProgress').textContent='Întrebarea '+(qi+1)+' din '+quiz.length+' • Scor: '+score;document.getElementById('question').textContent=q.q;document.getElementById('quizResult').textContent='Alege un răspuns.';document.getElementById('nextQuestion').disabled=true;document.getElementById('nextQuestion').textContent=qi===quiz.length-1?'Vezi rezultatul':'Următoarea întrebare';answered=false;document.getElementById('answers').innerHTML='';q.a.forEach((a,i)=>{let b=document.createElement('button');b.textContent=a;b.onclick=()=>{if(answered)return;answered=true;let ok=i===q.c;if(ok)score++;document.getElementById('quizResult').textContent=(ok?'Corect! ':'Nu chiar. ')+q.e;document.getElementById('quizProgress').textContent='Întrebarea '+(qi+1)+' din '+quiz.length+' • Scor: '+score;document.getElementById('nextQuestion').disabled=false;[...document.querySelectorAll('#answers button')].forEach(x=>x.disabled=true)};document.getElementById('answers').append(b)})}
+document.getElementById('nextQuestion').onclick=()=>{if(qi<quiz.length-1){qi++;showQ()}else{document.getElementById('question').textContent='Test încheiat!';document.getElementById('answers').innerHTML='';document.getElementById('quizResult').textContent='Scor final: '+score+' din '+quiz.length+'.';document.getElementById('nextQuestion').textContent='Reia testul';document.getElementById('nextQuestion').onclick=()=>{qi=0;score=0;document.getElementById('nextQuestion').onclick=nextQuiz;showQ()}}};function nextQuiz(){qi=0;score=0;showQ()}showQ();
+if('serviceWorker'in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+</script>
+</body></html>
